@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1496.25 465.44">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        font-family: SFProDisplay-Regular, 'SF Pro Display';
+      }
+
+      .cls-2, .cls-4, .cls-5 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-3 {
+        letter-spacing: -.08em;
+      }
+
+      .cls-6 {
+        fill: #d97757;
+      }
+
+      .cls-4, .cls-7 {
+        fill: #faf9f5;
+        font-size: 250.32px;
+      }
+
+      .cls-5 {
+        font-family: IvyOraDisplay-MediumItalic, 'IvyOra Display';
+        font-style: italic;
+        font-weight: 500;
+      }
+    </style>
+  </defs>
+  <g id="_5" data-name="5">
+    <g>
+      <path class="cls-6" d="M658.03,71.89l-123.07,219.81c-3.76,6.71,2.73,14.52,10.02,12.05,30.65-10.38,88.92-26.86,135.67-20.86,42.03,5.39,112.42,67.39,158.72,112.49,6.98,6.8,17.98-1.75,13.13-10.2l-179.87-313.37c-3.25-5.66-11.42-5.61-14.61.08Z"/>
+      <text class="cls-7" transform="translate(55.7 286.28) scale(1.14 1)"><tspan class="cls-5" x="0" y="0">a</tspan><tspan class="cls-2" x="102.88" y="0">r</tspan><tspan class="cls-3" x="164.99" y="0">k</tspan><tspan class="cls-1" x="265.35" y="0">e</tspan></text>
+      <text class="cls-4" transform="translate(811.59 286.28) scale(1.14 1)"><tspan x="0" y="0">studio</tspan></text>
+    </g>
+  </g>
+</svg>
