@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -116,10 +117,8 @@ export default function Hero() {
             >
               Ver projetos →
             </a>
-            <a
-              href="https://cxmnoxoj4xc.typeform.com/to/hSbinkBh"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/diagnostico"
               className="flex items-center gap-2 rounded-[10px] px-5 py-3 text-[13px] uppercase transition-opacity hover:opacity-80"
               style={{
                 background: "#f47855",
@@ -129,7 +128,7 @@ export default function Hero() {
               }}
             >
               Fazer diagnóstico →
-            </a>
+            </Link>
           </motion.div>
         </div>
 

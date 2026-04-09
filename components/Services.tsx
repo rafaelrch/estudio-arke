@@ -21,19 +21,6 @@ const serviceCards = [
     expandable: true,
     image: "https://tqlehhfvlimtgqozqwmb.supabase.co/storage/v1/object/public/projetos/koplai/Prancheta-1.png",
   },
-  {
-    id: "tecnologia",
-    title: "Tecnologia",
-    subtitle:
-      "Do posicionamento ao código. Produtos que sustentam a narrativa da marca e convertem com precisão.",
-    items: [
-      "Protótipos e MVPs",
-      "UX/UI",
-      "Landing Pages",
-    ],
-    expandable: true,
-    image: "https://tqlehhfvlimtgqozqwmb.supabase.co/storage/v1/object/public/projetos/beautydesk/Prancheta-1.png",
-  },
 ];
 
 const accent = "#f47855";

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
@@ -25,10 +26,10 @@ export default function Navbar() {
         style={{ background: "rgba(0,0,0,0.45)", backdropFilter: "blur(10px)" }}
       >
         {/* Logo */}
-        <a href="/" className="shrink-0">
+        <Link href="/" className="shrink-0">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/arkeBranco.svg" alt="Arke Studio" style={{ height: 52, width: "auto", display: "block" }} />
-        </a>
+        </Link>
 
         {/* Desktop links */}
         <ul className="hidden lg:flex items-center gap-8">
@@ -51,10 +52,8 @@ export default function Navbar() {
 
         {/* Actions */}
         <div className="flex items-center gap-3">
-          <a
-            href="https://cxmnoxoj4xc.typeform.com/to/hSbinkBh"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/diagnostico"
             className="hidden sm:flex items-center gap-1.5 rounded-[10px] h-10 px-4 whitespace-nowrap transition-opacity hover:opacity-80"
             style={{
               background: "#fbf9f5",
@@ -66,7 +65,7 @@ export default function Navbar() {
             }}
           >
             FAZER DIAGNÓSTICO →
-          </a>
+          </Link>
 
           {/* Mobile menu button */}
           <button
@@ -103,10 +102,8 @@ export default function Navbar() {
               {link.label}
             </a>
           ))}
-          <a
-            href="https://cxmnoxoj4xc.typeform.com/to/hSbinkBh"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/diagnostico"
             className="mt-2 inline-flex items-center gap-2 rounded-[10px] h-10 px-4 text-[13px] uppercase w-fit transition-opacity hover:opacity-80"
             style={{
               background: "#fbf9f5",
@@ -117,7 +114,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen(false)}
           >
             FAZER DIAGNÓSTICO →
-          </a>
+          </Link>
         </motion.div>
       )}
     </header>

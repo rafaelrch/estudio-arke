@@ -30,8 +30,7 @@ const columns = [
   {
     heading: "Redes Sociais",
     links: [
-      { label: "Instagram", href: "#" },
-      { label: "Behance", href: "#" },
+      { label: "Instagram", href: "https://www.instagram.com/estudioarke/" },
     ],
   },
 ];

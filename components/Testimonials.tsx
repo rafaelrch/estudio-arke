@@ -51,6 +51,38 @@ const testimonials = [
     initials: "JM",
     color: "#f47855",
   },
+  {
+    quote: "A Arke transformou nosso conceito em uma marca que funciona dentro e fora do produto. Com a Koplai, o resultado foi clareza e velocidade nas decisões.",
+    name: "Rafael Moreira",
+    role: "CEO",
+    company: "Koplai",
+    initials: "RM",
+    color: "#1E68FF",
+  },
+  {
+    quote: "O trabalho de brand strategy da Arke deu vida ao posicionamento da Codorna. Hoje nossa comunicação fala por si e o público entende o valor imediato.",
+    name: "Ana Beatriz",
+    role: "Head de Marca",
+    company: "Codorna",
+    initials: "AB",
+    color: "#F24A7E",
+  },
+  {
+    quote: "A identidade construída com a Arke fez a BeautyDesk parecer muito mais profissional e confiável. Isso nos ajudou a ganhar clientes grandes em semanas.",
+    name: "Marcos Lima",
+    role: "Cofundador",
+    company: "BeautyDesk",
+    initials: "ML",
+    color: "#0B3D91",
+  },
+  {
+    quote: "A Arke nos ajudou a transformar o estilo da Youh em uma marca coesa, moderna e memorável. O resultado aparece em cada peça e em cada cliente que chega.",
+    name: "Letícia Dias",
+    role: "Fundadora",
+    company: "Youh",
+    initials: "LD",
+    color: "#FF6B2E",
+  },
 ];
 
 function TestimonialCard({ t }: { t: (typeof testimonials)[0] }) {

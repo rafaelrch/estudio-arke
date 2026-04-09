@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export default function CTA() {
   return (
@@ -72,10 +73,8 @@ export default function CTA() {
           viewport={{ once: true }}
           transition={{ type: "spring", bounce: 0.2, duration: 0.5, delay: 0.3 }}
         >
-          <a
-            href="https://cxmnoxoj4xc.typeform.com/to/hSbinkBh"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/diagnostico"
             className="inline-flex items-center gap-2 rounded-[10px] px-6 py-3 text-[13px] uppercase transition-opacity hover:opacity-80"
             style={{
               background: "#0a0a0a",
@@ -85,7 +84,7 @@ export default function CTA() {
             }}
           >
             Fazer diagnóstico →
-          </a>
+          </Link>
         </motion.div>
       </div>
     </section>
